@@ -4,5 +4,9 @@
 
 [scan_kran22026_2026-08-19-10-18-22.pdf](https://github.com/user-attachments/files/31200202/scan_kran22026_2026-08-19-10-18-22.pdf)
 
+[scan_kran22026_2026-08-19-13-44-04.pdf](https://github.com/user-attachments/files/31203737/scan_kran22026_2026-08-19-13-44-04.pdf)
+
+
+
 
 
